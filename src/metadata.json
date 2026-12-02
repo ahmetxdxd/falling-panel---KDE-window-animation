@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Id": "kwin6_effect_paintingdrop",
+        "Name": "Painting Drop",
+        "Name[tr]": "Painting Drop (Düşen Tablo)",
+        "Description": "Windows unhinge from the close-button corner like a wall painting losing a screw, tilt, and drop down",
+        "Description[tr]": "Pencereler kapatma tuşundaki vida sökülmüş bir tablo gibi hafif yamulur ve aşağı düşerek kapanır",
+        "Category": "Window Open/Close Animation",
+        "EnabledByDefault": false,
+        "Icon": "preferences-system-windows-effect-glide",
+        "License": "GPL-3.0-or-later",
+        "Version": "1.0.0",
+        "Authors": [
+            {
+                "Name": "Emir"
+            }
+        ],
+        "Website": "https://github.com/USERNAME/kwin-effect-paintingdrop"
+    },
+    "X-KWin-Exclusive-Category": "toplevel-open-close-animation",
+    "X-KDE-ConfigModule": "kwin_paintingdrop_config"
+}
